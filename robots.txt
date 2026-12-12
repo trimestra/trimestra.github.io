@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /gracias.html
-Sitemap: https://pvazqueznoia-hub.github.io/trimestra/sitemap.xml
+Sitemap: https://trimestra.github.io/sitemap.xml
