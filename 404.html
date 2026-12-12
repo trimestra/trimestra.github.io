@@ -9,12 +9,33 @@
 <title>Fiscoli: calculadora de autónomos 2027 gratis (IVA, IRPF y cuota)</title>
 <meta name="description" content="Calculadora de autónomos 2027 gratis: cuánto apartar para IVA e IRPF, tu tramo de cuota y la regularización. Panel en Excel y Google Sheets con 303 y 130: pago único.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://fiscoli.com/#org", "name": "Fiscoli", "alternateName": ["Fiscoli autónomos", "Fiscoli panel del autónomo", "Trimestra"], "url": "https://fiscoli.com/", "sameAs": ["https://payhip.com/Trimestra", "https://github.com/trimestra"]}, {"@type": "WebSite", "@id": "https://fiscoli.com/#web", "name": "Fiscoli", "url": "https://fiscoli.com/", "inLanguage": "es-ES", "publisher": {"@id": "https://fiscoli.com/#org"}}]}</script><meta property="og:site_name" content="Fiscoli"><meta property="og:type" content="website"><meta property="og:image" content="https://fiscoli.com/trimestra-7s.jpg">
-<meta name="theme-color" content="#f5f6f3"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c0f0d'/%3E%3Crect x='9' y='9' width='14' height='14' fill='%23f4d21f' transform='rotate(-8 16 16)'/%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..600&display=swap" rel="stylesheet"><link rel="stylesheet" href="/guia.css?v=3"></head>
+<meta name="theme-color" content="#f5f6f3"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c0f0d'/%3E%3Crect x='9' y='9' width='14' height='14' fill='%23f4d21f' transform='rotate(-8 16 16)'/%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..600&display=swap" rel="stylesheet"><link rel="stylesheet" href="/guia.css?v=3"><style>
+.story{height:240vh}
+.story h1{margin:0}
+.story .go{align-self:flex-start;margin:26px 0 auto}
+.calcx .out .huge{margin-bottom:14px}
+.aparte{margin:0 0 26px;font-size:17px;color:var(--mute)}.aparte b{color:var(--ink);font-weight:600}
+.upsell{display:block;margin-top:30px;border:1px solid var(--ink);text-decoration:none;color:var(--ink);background:#fff;transition:transform .5s var(--e),box-shadow .5s var(--e)}
+.upsell:hover{transform:translateY(-3px);box-shadow:0 14px 0 -6px var(--hl)}
+.upsell img{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
+.upsell .u{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 18px}
+.upsell .u b{font-size:19px;font-weight:600;line-height:1.25}
+.upsell .u small{display:block;font-size:14px;color:var(--mute);font-weight:400;margin-top:3px}
+.upsell .u i{flex:none;font-style:normal;width:46px;height:46px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-size:20px}
+.upsell:hover .u i{background:var(--hl);color:var(--ink)}
+.upsell .ex{display:block;padding:10px 18px 0;font-size:12px;color:var(--mute)}
+.plist .top .price{font-size:clamp(40px,4.4vw,72px)}
+.plist .price .tag{display:block;font:500 14px "Archivo",system-ui,sans-serif;letter-spacing:0;color:var(--ink);margin-bottom:8px}
+.plist .price .tag em{font-style:normal;color:var(--mute);text-decoration:line-through}
+.upsell .u{border-bottom:1px solid var(--line)}.upsell img{border-bottom:0}
+@media(max-width:900px){.story .go{width:100%;margin:22px 0 44px;padding:14px 20px;text-align:center;line-height:1.3}.upsell .u b{font-size:17px}}
+</style></head>
 <body class="home">
 <a class="skip" href="/#contenido" style="position:absolute;left:-999px">Saltar al contenido</a><header class="top"><div class="w"><a class="logo" href="/index.html" aria-label="Fiscoli, inicio"><i></i>Fiscoli</a><nav aria-label="Principal"><a href="/index.html#calculadora">Calculadora</a><a href="cuota-autonomos-2027.html">Cuota 2027</a><a href="modelo-130.html">Modelo 130</a><a href="calendario-fiscal-2027.html">Calendario</a><a href="/index.html#precios">Precios</a></nav></div></header>
 <div id="contenido">
 <section class="story" aria-label="Por qué apartar dinero"><div class="stage"><div class="w" style="position:relative;height:100%;display:flex;flex-direction:column;justify-content:flex-end">
 <h1>Sabes cuánto has facturado. ¿Sabes cuánto es tuyo?</h1>
+<a class="btn mag go js-calc" href="/#calc-form">Calcular gratis cuánto debo apartar</a>
 <p class="hint">Ejemplo: una factura de 1.000 € más IVA</p>
 <div class="num" aria-hidden="true"><span class="a">1.210 €</span><span class="b">210 € de IVA</span></div>
 <div class="caps">
@@ -25,7 +46,7 @@
 </div>
 <div class="bar" aria-hidden="true"><i class="t" style="width:100%"></i><i class="v"></i><i class="r"></i><i class="c"></i></div>
 <div class="legend" aria-hidden="true"><span style="--c:var(--ink)">Tuyo</span><span style="--c:var(--hl)">IVA</span><span style="--c:#8e968f">IRPF</span><span style="--c:#bfc5bd">Cuota</span><span>Proporciones orientativas</span></div>
-<a class="orb mag" href="/#calculadora"><span>Calcula lo tuyo gratis</span></a>
+<a class="orb mag js-calc" href="/#calc-form"><span>Calcula lo tuyo gratis</span></a>
 </div></div></section>
 
 <section class="sec" id="calculadora"><div class="w">
@@ -41,11 +62,13 @@
 <p class="note">Estimación orientativa con la tabla de tramos de 2026 (la de 2027 aún no está publicada), tipo de cotización del 31,6 % (MEI de 2027 al 1,0 %), gastos de difícil justificación del 5 % y una escala de IRPF general. No sustituye a un asesor.</p>
 </div>
 <div class="out" aria-live="polite">
-<span class="lbl">Aparta este mes</span><b class="huge" id="o-apartar"></b>
+<span class="lbl">Reserva para IVA e IRPF</span><b class="huge" id="o-apartar"></b>
+<p class="aparte" id="o-cuota"></p>
 <div class="split" id="o-split" role="img" aria-label="Reparto de lo que cobras"></div>
 <div class="legend2" id="o-legend"></div>
 <div class="rows"><div><span>IVA para el modelo 303</span><b id="o-iva"></b></div><div><span>Reserva para IRPF (130 y renta)</span><b id="o-irpf"></b></div><div><span>Tu tramo de cuota real</span><b id="o-tramo"></b></div></div>
 <div class="verdict" id="o-ver"></div>
+<a class="upsell" href="https://payhip.com/b/n2rgd"><span class="u"><b>Controla todo el trimestre con el Panel · 14,95 €<small>Con tus facturas reales: hucha mensual, 303, 130, renta y cuota. Pago único.</small></b><i aria-hidden="true">→</i></span><span class="ex">Panel 2027 · pestaña Resumen con datos de ejemplo</span><img src="/panel-ejemplo.jpg" width="900" height="636" loading="lazy" alt="Pestaña Resumen del Panel 2027 en Excel con datos de ejemplo: trimestre T1, debes tener apartado hoy 1.656,21 €, próximo pago 303 + 130 de 1.638,00 € antes del 20/04/2027 y regularización de cuota estimada de 1.536,63 €"></a>
 </div></form>
 </div></section>
 
@@ -63,9 +86,9 @@
 <p class="intro">Apuntas tus facturas y tus gastos. El panel hace el resto, con fórmulas a la vista que puedes comprobar.</p></div>
 <div class="sheet">
 <div role="img" aria-label="Pestaña Resumen del panel Fiscoli con datos de ejemplo">
-<div class="kv"><span>Trimestre en curso</span><b>T1</b><span>Debes tener apartado hoy</span><b class="hlt">552,36 €</b><span>Próximo pago (303 + 130)</span><b>1.638,00 €</b><span>Fecha límite</span><b>20/04/2027</b><span>Regularización de cuota estimada</span><b>+1.531,77 €</b></div>
+<div class="kv"><span>Trimestre en curso</span><b>T1</b><span>Debes tener apartado hoy</span><b class="hlt">1.656,21 €</b><span>Próximo pago (303 + 130)</span><b>1.638,00 €</b><span>Fecha límite</span><b>20/04/2027</b><span>Regularización de cuota estimada</span><b>+1.536,63 €</b></div>
 <div class="tabs"><span>Inicio</span><span class="on">Resumen</span><span>Ajustes</span><span>Ingresos</span><span>Gastos</span><span>Mensual</span><span>Trimestres</span><span>Cuota RETA</span><span>Renta</span></div>
-<p class="note">Datos de ejemplo: 3.000 €/mes de facturación. Tu base se queda corta: súbela a 1.356,21 €.</p>
+<p class="note">Datos de ejemplo: 3.000 €/mes de facturación, de enero a marzo. Tu base se queda corta: súbela a 1.356,21 €.</p>
 </div>
 <ul class="feat">
 <li><b>Hucha mensual</b>Cuánto mover a tu cuenta de impuestos cada mes.</li>
@@ -96,11 +119,10 @@
 <p class="intro">Pago seguro con tarjeta a través de Payhip y Stripe. Descarga inmediata. IVA incluido.</p></div>
 <div class="plist">
 <a class="pr" href="/#calculadora"><h3>Gratis</h3><span class="price">0 €</span><span class="what"><span>Calculadora de cuánto apartar</span><span>Tu tramo de cuota real</span><span>Checklist del trimestre en PDF</span></span></a>
-<a class="pr" href="https://payhip.com/b/7iIoB"><h3>Tarifa justa</h3><span class="price"><s>9,95 €</s>4,95 €<small>pago único</small></span><span class="what"><span>Tu precio mínimo por hora y jornada</span><span>Cuota, gastos, IRPF y semanas libres</span><span>Comparador de tarifas</span></span></a>
-<a class="pr top" href="https://payhip.com/b/n2rgd"><h3>Panel 2027</h3><span class="price"><s>29,95 €</s>14,95 €<small>pago único</small></span><span class="what"><span>Excel y Google Sheets</span><span>303, 130, cuota RETA y renta</span><span>Cuánto apartar cada mes</span><span>Correcciones de la edición 2027</span></span></a>
-<a class="pr" href="https://payhip.com/b/tN0MV"><h3>Pro</h3><span class="price"><s>59,95 €</s>24,95 €<small>pago único</small></span><span class="what"><span>Panel 2027 y Tarifa justa (19,90 € por separado)</span><span>Guía «El trimestre en 20 minutos»</span><span>Edición 2028 incluida</span><span>Aviso si cambian las cuotas</span></span></a>
+<a class="pr" href="https://payhip.com/b/7iIoB"><h3>Tarifa justa</h3><span class="price">4,95 €<small>pago único</small></span><span class="what"><span>Tu precio mínimo por hora y jornada</span><span>Cuota, gastos, IRPF y semanas libres</span><span>Comparador de tarifas</span></span></a>
+<a class="pr top" href="https://payhip.com/b/n2rgd"><h3>Panel 2027</h3><span class="price"><span class="tag">Lanzamiento · <em>29,95 €</em></span>14,95 €<small>pago único</small></span><span class="what"><span>Excel y Google Sheets</span><span>303, 130, cuota RETA y renta</span><span>Cuánto apartar cada mes</span><span>Correcciones de la edición 2027</span></span></a>
+<a class="pr" href="https://payhip.com/b/tN0MV"><h3>Pro</h3><span class="price">24,95 €<small>pago único</small></span><span class="what"><span>Panel 2027 y Tarifa justa (19,90 € por separado)</span><span>Guía «El trimestre en 20 minutos»</span><span>Edición 2028 incluida</span><span>Aviso si cambian las cuotas</span></span></a>
 </div>
-<p class="pnote">Lanzamiento: 20 % de descuento para las 50 primeras compras con el código PRIMEROS50. El Panel queda en 11,96 € y Pro en 19,96 €. Cuando se agoten los 50 usos, el código deja de funcionar. Si compras el Panel, Tarifa justa te sale un 20 % más barata en el mismo carrito.</p>
 </div></section>
 
 <section class="sec tight" id="preguntas"><div class="w">
@@ -130,7 +152,7 @@ function calc(){
   const rc=Math.max(0,(f-g)*.93); let t=T[0]; for(const r of T) if(rc>=r[0]) t=r;
   const myBase=c/TIPO, reg=tp?0:(myBase<t[1]-.5?(t[1]-myBase)*TIPO*12:(myBase>t[2]+.5?-(myBase-t[2])*TIPO*12:0));
   const cobrado=f*(1+iva-ret), libre=Math.max(0,cobrado-ivaN-irpfM-c-g*1.21);
-  $("o-apartar").textContent=eur(ivaN+irpfM);$("o-iva").textContent=eur(ivaN);$("o-irpf").textContent=eur(irpfM);$("o-tramo").textContent=t[3];
+  $("o-apartar").textContent=eur(ivaN+irpfM);$("o-iva").textContent=eur(ivaN);$("o-irpf").textContent=eur(irpfM);$("o-tramo").textContent=t[3];$("o-cuota").innerHTML=`Cuota de autónomos: <b>${eur(c)}</b> aparte`;
   const parts=[["Tuyo",libre,"var(--ink)"],["IVA",ivaN,"var(--hl)"],["IRPF",irpfM,"#8e968f"],["Cuota",c,"#bfc5bd"],["Gastos",g*1.21,"var(--line)"]],tot=parts.reduce((a,p)=>a+p[1],0)||1;
   $("o-split").innerHTML=parts.map(p=>`<i style="width:${p[1]/tot*100}%;background:${p[2]}"></i>`).join("");
   $("o-legend").innerHTML=parts.map(p=>`<span style="--c:${p[2]}">${p[0]} ${eur(p[1])}</span>`).join("");
@@ -140,7 +162,7 @@ function calc(){
   else if(reg<0){v.className="verdict ok";v.textContent=`Cotizas por encima de tu tramo: te devolverían unos ${eur(-reg)} al año o puedes bajar tu base.`;}
   else{v.className="verdict ok";v.textContent=`Tu cuota encaja con tu tramo (${t[3]}). Tu tipo efectivo de IRPF estimado es del ${(eff*100).toFixed(1).replace(".",",")} %.`;}
 }
-$("calc-form").addEventListener("input",calc);$("calc-form").addEventListener("submit",e=>e.preventDefault());calc();
+$("calc-form").addEventListener("input",calc);document.querySelectorAll(".js-calc").forEach(a=>a.addEventListener("click",()=>setTimeout(()=>{const f=$("fac");f.focus({preventScroll:true});f.select()},matchMedia("(pointer:fine)").matches?1100:350)));$("calc-form").addEventListener("submit",e=>e.preventDefault());calc();
 const C=[["Fiscoli Panel 2027 (pago único)",14.95,true],["Asesoría online con promoción (14,95 €/mes)",179.4],["Asesoría online sin promoción (29,90 €/mes)",358.8],["Plan completo asesoría (24,95 €/mes)",299.4]];
 $("cmp").innerHTML=C.map(([n,v,me])=>`<div class="r${me?" me":""}"><span>${n}</span><div class="t" style="width:${Math.max(18,v/358.8*100)}%">${v.toLocaleString("es-ES",{style:"currency",currency:"EUR"})}</div></div>`).join("");
 const Q=[["¿Sirve para mi caso?","Para autónomos persona física en estimación directa simplificada y régimen general de IVA, que presentan los modelos 303 y 130. No sirve para módulos, recargo de equivalencia ni sociedades."],
