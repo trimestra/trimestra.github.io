@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /gracias.html
-Sitemap: https://trimestra.github.io/sitemap.xml
+Sitemap: https://fiscoli.com/sitemap.xml
