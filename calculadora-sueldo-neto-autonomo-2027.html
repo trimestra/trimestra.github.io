@@ -56,4 +56,5 @@ function calc(){const f=Math.max(0,+$("f").value||0),g=Math.max(0,+$("g").value|
  $("r_tramo").textContent=tp?"Tarifa plana":tr[2];$("r_cuota").textContent=eur(cuota);$("r_irpf").textContent=eur(irpf);$("r_neto").textContent=eur(f-g-cuota-irpf)}
 ["f","g","tp"].forEach(i=>$(i).addEventListener("input",calc));calc();
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0e4e263c256d4ef0b876d6f04291a5ef"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>
