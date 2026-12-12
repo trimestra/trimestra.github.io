@@ -182,13 +182,17 @@ mark{background:var(--hl);color:#17202b;padding:0 .2em}
 @media(max-width:1080px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.plans{grid-template-columns:minmax(0,1fr)}}
 .plan{transition:transform .18s cubic-bezier(.2,.8,.2,1),border-color .18s}.plan:hover{transform:translateY(-3px)}@media(prefers-reduced-motion:reduce){.plan{transition:none}.plan:hover{transform:none}}
 </style>
+<section class="band" id="video"><div class="w" style="display:flex;gap:32px;align-items:center;flex-wrap:wrap">
+<video src="trimestra-7s.mp4" poster="trimestra-7s.jpg" autoplay muted loop playsinline style="width:260px;max-width:70vw;border-radius:22px;box-shadow:0 20px 50px rgba(0,0,0,.25)"></video>
+<div style="flex:1;min-width:260px"><h2>Cobras 1.210 €. 210 no son tuyos.</h2><p>Y aún faltan el 130, la cuota y la renta. El Panel 2027 te dice cada mes cuánto apartar, por menos de lo que cuesta un solo mes de gestoría online.</p><a class="btn" href="#precios">Ver precios · desde 4,95 €</a></div>
+</div></section>
 <section class="band soft" id="precios"><div class="w">
   <h2>Precios</h2>
   <div class="plans">
     <div class="plan"><h3>Gratis</h3><div class="p">0 €</div><ul><li>Calculadora: cuánto apartar este mes</li><li>Tu tramo de cuota real y aviso de regularización</li><li>Checklist del trimestre en PDF</li></ul><a class="btn alt" href="#calculadora">Usar ahora</a></div>
-    <div class="plan"><h3>Tarifa justa</h3><div class="p">9,95 € <small>pago único</small></div><ul><li>Tu precio mínimo por hora y por jornada</li><li>Cuenta cuota, gastos, IRPF y semanas libres</li><li>Comparador de tarifas: cuánto te queda con cada una</li></ul><a class="btn alt buy" data-plan="tarifa" href="#precios">Comprar Tarifa justa</a></div>
-    <div class="plan top"><h3>Panel 2027</h3><div class="p">29,95 € <small>pago único</small></div><ul><li>Panel completo en Excel y Google Sheets</li><li>303, 130, cuota RETA y renta estimada</li><li>Cuánto apartar cada mes, sin sorpresas</li><li>Correcciones de la edición 2027 incluidas</li></ul><a class="btn buy" data-plan="panel" href="#precios">Comprar el panel</a></div>
-    <div class="plan"><h3>Pro</h3><div class="p">59,95 € <small>pago único</small></div><ul><li>Panel 2027 y Tarifa justa</li><li>Guía «El trimestre en 20 minutos» (PDF)</li><li>Edición 2028 incluida cuando salga</li><li>Aviso por correo si cambian las cuotas</li></ul><a class="btn alt buy" data-plan="pro" href="#precios">Comprar Pro</a></div>
+    <div class="plan"><h3>Tarifa justa</h3><div class="p"><s style="opacity:.5;font-size:.6em">9,95 €</s> 4,95 € <small>pago único</small></div><ul><li>Tu precio mínimo por hora y por jornada</li><li>Cuenta cuota, gastos, IRPF y semanas libres</li><li>Comparador de tarifas: cuánto te queda con cada una</li></ul><a class="btn alt buy" data-plan="tarifa" href="#precios">Comprar Tarifa justa</a></div>
+    <div class="plan top"><h3>Panel 2027</h3><div class="p"><s style="opacity:.5;font-size:.6em">29,95 €</s> 14,95 € <small>pago único</small></div><ul><li>Panel completo en Excel y Google Sheets</li><li>303, 130, cuota RETA y renta estimada</li><li>Cuánto apartar cada mes, sin sorpresas</li><li>Correcciones de la edición 2027 incluidas</li></ul><a class="btn buy" data-plan="panel" href="#precios">Comprar el panel</a></div>
+    <div class="plan"><h3>Pro</h3><div class="p"><s style="opacity:.5;font-size:.6em">59,95 €</s> 24,95 € <small>pago único</small></div><ul><li>Panel 2027 y Tarifa justa</li><li>Guía «El trimestre en 20 minutos» (PDF)</li><li>Edición 2028 incluida cuando salga</li><li>Aviso por correo si cambian las cuotas</li></ul><a class="btn alt buy" data-plan="pro" href="#precios">Comprar Pro</a></div>
   </div>
   <p class="note"><strong>Lanzamiento:</strong> 20 % de descuento para las 50 primeras compras con el código <strong>PRIMEROS50</strong>. Si compras el Panel, Tarifa justa te sale un 20 % más barata en el mismo carrito.</p>
   <p class="note" id="paynote" hidden>Pago seguro con Payhip (tarjeta o PayPal). Descarga inmediata tras el pago. Precios con IVA incluido.</p>
@@ -237,7 +241,7 @@ function calc(){
   else{v.className="verdict ok";v.textContent=`Tu cuota encaja con tu tramo (${t[3]}). Tu tipo efectivo de IRPF estimado es del ${(eff*100).toFixed(1).replace(".",",")} %.`;}
 }
 $("calculadora").addEventListener("input",calc);$("calculadora").addEventListener("submit",e=>e.preventDefault());calc();
-const C=[["Trimestra Panel 2027 (pago único)",29.95,true],["Asesoría online con promoción (14,95 €/mes)",179.4],["Asesoría online sin promoción (29,90 €/mes)",358.8],["Plan completo asesoría (24,95 €/mes)",299.4]];
+const C=[["Trimestra Panel 2027 (pago único)",14.95,true],["Asesoría online con promoción (14,95 €/mes)",179.4],["Asesoría online sin promoción (29,90 €/mes)",358.8],["Plan completo asesoría (24,95 €/mes)",299.4]];
 $("cmp").innerHTML=C.map(([n,v,me])=>`<div class="r${me?" me":""}"><span>${n}</span><div class="t" style="width:${Math.max(16,v/358.8*100)}%">${v.toLocaleString("es-ES",{style:"currency",currency:"EUR"})}</div></div>`).join("");
 const Q=[["¿Sirve para mi caso?","Para autónomos persona física en estimación directa simplificada y régimen general de IVA, que presentan los modelos 303 y 130. No sirve para módulos, recargo de equivalencia ni sociedades."],
 ["¿Presenta los impuestos por mí?","No. Te da las cifras listas y los plazos; tú las copias en la sede de la Agencia Tributaria o se las pasas a tu gestor."],
@@ -251,5 +255,7 @@ for(const b of document.querySelectorAll(".buy")){const u=PAY[b.dataset.plan];if
 }
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0e4e263c256d4ef0b876d6f04291a5ef"}'></script><!-- End Cloudflare Web Analytics -->
+<style>.stk{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;background:#17202b;color:#fff;border-radius:16px;padding:12px 14px;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 10px 30px rgba(0,0,0,.3);font-weight:600}.stk a{background:#f2c230;color:#17202b;border-radius:10px;padding:10px 14px;text-decoration:none;white-space:nowrap}@media(max-width:760px){.stk{display:flex}body{padding-bottom:84px}}</style>
+<div class="stk"><span>Panel 2027 · <s style="opacity:.6">29,95 €</s> 14,95 €</span><a href="#precios">Lo quiero</a></div>
 </body>
 </html>
