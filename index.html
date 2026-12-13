@@ -8,9 +8,9 @@
 <meta property="og:url" content="https://fiscoli.com/">
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Calculadora de autónomos 2027: IVA, IRPF y cuota | Fiscoli</title>
-<meta name="description" content="Calculadora de autónomos 2027 gratis: cuánto apartar para IVA e IRPF, tu tramo de cuota y la regularización. Panel en Excel y Google Sheets con 303 y 130: pago único.">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "@id": "https://fiscoli.com/#calculadora", "name": "Calculadora de autónomos: cuánto apartar para IVA e IRPF", "url": "https://fiscoli.com/#calculadora", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "inLanguage": "es-ES", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@id": "https://fiscoli.com/#org"}}, {"@type": "Organization", "@id": "https://fiscoli.com/#org", "name": "Fiscoli", "alternateName": ["Fiscoli autónomos", "Fiscoli panel del autónomo"], "url": "https://fiscoli.com/", "sameAs": ["https://payhip.com/Fiscoli"]}, {"@type": "WebSite", "@id": "https://fiscoli.com/#web", "name": "Fiscoli", "url": "https://fiscoli.com/", "inLanguage": "es-ES", "publisher": {"@id": "https://fiscoli.com/#org"}}]}</script><meta property="og:site_name" content="Fiscoli"><meta property="og:type" content="website"><meta property="og:image" content="https://fiscoli.com/fiscoli-7s.jpg">
+<title>Cuánto apartar para impuestos siendo autónomo | Fiscoli</title>
+<meta name="description" content="Calcula gratis cuánto apartar cada mes para IVA e IRPF siendo autónomo: escribe lo que facturas y lo ves al momento. Sin registro. Incluye tu tramo de cuota 2027.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "@id": "https://fiscoli.com/#calculadora", "name": "Calculadora de autónomos: cuánto apartar para IVA e IRPF", "url": "https://fiscoli.com/#calculadora", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "inLanguage": "es-ES", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@id": "https://fiscoli.com/#org"}}, {"@type": "Organization", "@id": "https://fiscoli.com/#org", "name": "Fiscoli", "alternateName": ["Fiscoli autónomos", "Fiscoli panel del autónomo"], "url": "https://fiscoli.com/", "sameAs": ["https://payhip.com/Fiscoli"]}, {"@type": "WebSite", "@id": "https://fiscoli.com/#web", "name": "Fiscoli", "url": "https://fiscoli.com/", "inLanguage": "es-ES", "publisher": {"@id": "https://fiscoli.com/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto tengo que apartar para impuestos como autónomo?", "acceptedAnswer": {"@type": "Answer", "text": "Todo el IVA que cobras (menos el de tus gastos) más el adelanto del IRPF si no te retienen; la cuota de autónomos va aparte. Por ejemplo, con 1.000 € facturados sin gastos ni retención te ingresan 1.210 € y apartas unos 248 €. La calculadora gratuita de Fiscoli te da la cifra con tus datos."}}]}]}</script><meta property="og:site_name" content="Fiscoli"><meta property="og:type" content="website"><meta property="og:image" content="https://fiscoli.com/fiscoli-7s.jpg">
 <meta name="theme-color" content="#f5f6f3"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c0f0d'/%3E%3Crect x='9' y='9' width='14' height='14' fill='%23f4d21f' transform='rotate(-8 16 16)'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..600&display=swap" rel="stylesheet">
 <style>
@@ -164,7 +164,10 @@ footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 </div></section>
 
 <section class="sec" id="preguntas"><div class="w">
-<div class="head"><h2>Preguntas</h2></div>
+<div class="head"><h2>Cuánto apartar para impuestos siendo autónomo</h2>
+<p>Lo que te ingresa un cliente no es todo tuyo. De cada factura sale el IVA que cobraste (lo pagas en el modelo 303), un adelanto del IRPF (modelo 130, si no te retienen) y aparte tu cuota de autónomos. Por eso conviene apartar una parte cada mes, en lugar de esperar al trimestre.</p>
+<p>Ejemplo con la calculadora: facturas 1.000 € sin IVA, sin gastos ni retención y con 300 € de cuota. Te ingresan 1.210 €; 210 € son IVA y unos 38 € van al IRPF, así que apartas 248 € y la cuota va aparte. <a href="#calculadora">Haz la cuenta con tus cifras</a>.</p></div>
+<h2 style="margin-top:40px">Preguntas</h2>
 <div class="faq" id="faq"></div>
 </div></section>
 </main>
@@ -198,7 +201,7 @@ function calc(){
   else{v.className="verdict ok";v.textContent=`Tu cuota encaja con tu tramo (${t[3]}). Tu tipo efectivo de IRPF estimado es del ${(eff*100).toFixed(1).replace(".",",")} %.`;}
 }
 $("calc-form").addEventListener("input",calc);document.querySelectorAll(".js-calc").forEach(a=>a.addEventListener("click",()=>setTimeout(()=>{const f=$("fac");f.focus({preventScroll:true});f.select()},400)));$("calc-form").addEventListener("submit",e=>e.preventDefault());calc();
-const Q=[["¿Sirve para mi caso?","Para autónomos persona física en estimación directa simplificada y régimen general de IVA, que presentan los modelos 303 y 130. No sirve para módulos, recargo de equivalencia ni sociedades."],
+const Q=[["¿Cuánto tengo que apartar para impuestos como autónomo?","Depende de lo que factures, tus gastos, la retención y tu cuota. Como orientación: todo el IVA que cobras (menos el de tus gastos) más el adelanto del IRPF. Escribe tu facturación en la calculadora de arriba y te dice la cifra del mes."],["¿Sirve para mi caso?","Para autónomos persona física en estimación directa simplificada y régimen general de IVA, que presentan los modelos 303 y 130. No sirve para módulos, recargo de equivalencia ni sociedades."],
 ["¿Presenta los impuestos por mí?","No. Te da las cifras listas y los plazos; tú las copias en la sede de la Agencia Tributaria o se las pasas a tu gestor."],
 ["¿Funciona en Google Sheets?","Sí. Recibes un archivo .xlsx que se abre en Excel, Google Sheets y LibreOffice, con las fórmulas intactas y sin macros."],
 ["¿Es un programa de facturación? ¿Y Verifactu?","No emite facturas. Es una hoja de cálculo para controlar tus cifras, así que Verifactu no le afecta. Tus facturas las sigues haciendo con tu programa."],
