@@ -1,0 +1,18 @@
+# Fiscoli
+
+> Calculadoras y guías gratuitas para autónomos persona física en España (estimación directa simplificada y régimen general de IVA). Fiscoli no solo calcula impuestos: ayuda a decidir qué hacer con el dinero. Los resultados son estimaciones, no asesoría fiscal.
+
+## Herramientas
+- [Cuánto apartar cada mes](https://fiscoli.com/): IVA, IRPF y tramo de cuota según lo que facturas
+- [Dinero Libre](https://fiscoli.com/dinero-libre.html): cuánto del saldo del banco puedes gastar y si puedes permitirte una compra
+- [Cuánto facturar para ganar lo que quieres](https://fiscoli.com/cuanto-facturar-para-ganar.html): de sueldo limpio a facturación
+- [Cuánto paga un autónomo al trimestre](https://fiscoli.com/cuanto-paga-autonomo-trimestre.html): modelos 303 y 130
+- [Gastos de difícil justificación 2026](https://fiscoli.com/gastos-dificil-justificacion-2026.html): ahorro con el 10 %
+- [Sueldo neto del autónomo](https://fiscoli.com/calculadora-sueldo-neto-autonomo-2027.html)
+- [Cuánto cobrar por hora](https://fiscoli.com/cuanto-cobrar-por-hora-autonomo.html)
+
+## Guías
+- [Cuota de autónomos 2027](https://fiscoli.com/cuota-autonomos-2027.html)
+- [Modelo 130](https://fiscoli.com/modelo-130.html)
+- [Modelo 303](https://fiscoli.com/modelo-303-como-rellenar.html)
+- [Calendario fiscal 2027](https://fiscoli.com/calendario-fiscal-2027.html)
