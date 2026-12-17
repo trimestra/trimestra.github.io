@@ -2,7 +2,7 @@
    - IRPF: escala estatal + autonómica de referencia y mínimo personal de 5.550 € (Ley 35/2006, arts. 57 y 63).
    - Modelo 130: 20 % hasta el 4.º trimestre de 2026; 19 % desde 2027 si se factura menos de 250.000 € (Real Decreto-ley 43/2026, pendiente de convalidación).
    - Gastos de difícil justificación: 5 % con máximo de 2.000 € (regla general, la más prudente).
-   - Cuota: tabla de 2026 (Orden PJC/297/2026) con tipo del 31,6 % (MEI del 1 % en 2027). */
+   - Cuota: tabla de 2027 (Real Decreto-ley 46/2026) con tipo del 31,6 % (MEI del 1 % en 2027). */
 (function (g) {
   'use strict';
   var X = {};
